@@ -1892,6 +1892,9 @@ section.ed-order:not(.bgr) { background-image: none; }
 section.ed-order:not(.bgr) .enq-card { background-image: none; }
 .ed-ffwrap:not(.bgr) .facts .flip:nth-of-type(n) .face { background-image: none !important; }
 .ed-ffwrap:not(.bgr)::before { background-image: none !important; }
+
+/* softer hero background so the soaps stand out (the soap photo itself is not touched) */
+.ed-hero-scene { filter: saturate(.52) brightness(1.03); opacity: .74; }
 </style>
 </head>
 <body>
@@ -2537,7 +2540,7 @@ section.ed-order:not(.bgr) .enq-card { background-image: none; }
   var COMING = { 'rustic-sakura': 'Ready to use from 20 Dec', 'merry-berry': 'Ready to use from 20 Dec' };
   /* short skin-type line on each card (the pop-up keeps the longer note) */
   var SKIN = { coconut: 'Hands and kitchen', 'apple-carrot': 'Normal skin', tomato: 'Dry, sensitive skin', himalayan: 'Oily skin', 'honey-turmeric': 'Dry, sensitive skin', stout: 'Normal to dry skin', goatmilk: 'Dry, sensitive skin', vinegar: 'Oily skin', 'rustic-sakura': 'Normal to dry skin', 'merry-berry': 'Normal skin' };
-  var STOCK = { 'rustic-sakura': 9, 'merry-berry': 9, 'honey-turmeric': 5, goatmilk: 4, coconut: 3, tomato: 3, stout: 3, vinegar: 1, himalayan: 0, 'apple-carrot': 0 };
+  var STOCK = { 'rustic-sakura': 9, 'merry-berry': 9, 'honey-turmeric': 5, goatmilk: 4, coconut: 3, tomato: 3, stout: 3, vinegar: 0, himalayan: 0, 'apple-carrot': 0 };
   /* Extra photos for the pop-up carousel. Save the picture in assets/products/ and list it here, e.g.
      goatmilk: ['assets/products/goatmilk-2.jpg', 'assets/products/goatmilk-3.jpg']  (they appear after the first photo) */
   /* The first photo in each pop-up (cropped and brightened). Soaps without an entry here keep the old photos. */
