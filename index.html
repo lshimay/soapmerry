@@ -25,14 +25,14 @@
 <link rel="preload" as="image" href="assets/opt/logo-soapmerry.webp?v=loader">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Kalam:wght@300;400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400&display=swap">
 
 <style>
 /* =====================================================================
    TOKENS
    ===================================================================== */
 :root {
-  --paper:      #EFE7D9;
+  --paper:      #F7F6F2;
   --paper-2:    #E9E0D3;
   --paper-3:    #E1D3C1;
   --paper-edge: rgba(60, 45, 30, 0.16);
@@ -59,7 +59,7 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  background: var(--paper) url('assets/paper-hero.webp') center/cover fixed no-repeat;
+  background: var(--paper) url('assets/plaster-wide.webp?v=2') center/cover fixed no-repeat;
   color: var(--ink-2);
   font-family: var(--body);
   font-size: 16px;
@@ -457,7 +457,7 @@ section.ingredients .wrap {
 .ing p  { font-family: var(--script); font-size: .74rem; line-height: 1.8; color: var(--ink-2); margin-top: .2rem; }
 .map > .ing:nth-child(-n+4) { grid-row: 1; }
 .map > .ing:nth-child(n+6)  { grid-row: 3; }
-.bubble { grid-column: 2; grid-row: 2; justify-self: center; text-align: center; padding: 1.1rem 1.8rem .9rem; position: relative; z-index: 2; background: var(--paper) url('assets/paper-hero.webp') center/cover fixed no-repeat; border-radius: 50%; font-family: var(--script); font-size: .9rem; color: var(--ink); line-height: 1.8; }
+.bubble { grid-column: 2; grid-row: 2; justify-self: center; text-align: center; padding: 1.1rem 1.8rem .9rem; position: relative; z-index: 2; background: var(--paper) url('assets/plaster-wide.webp?v=2') center/cover fixed no-repeat; border-radius: 50%; font-family: var(--script); font-size: .9rem; color: var(--ink); line-height: 1.8; }
 
 /* =====================================================================
    PHOTO BANNER (draft)
@@ -1069,7 +1069,7 @@ section.cg { padding: 4.5rem 0 3rem; position: relative; }
 .qty-row.has-qty { background: rgba(115,107,2,.08); }
 
 /* mobile menu panel uses the same paper as the page */
-@media (max-width: 900px) { nav.pills { background: var(--paper) url("assets/paper-hero.webp") center/cover fixed no-repeat; } }
+@media (max-width: 900px) { nav.pills { background: var(--paper) url("assets/plaster-wide.webp?v=2") center/cover fixed no-repeat; } }
 
 
 /* ===== Palette v2: Linden Leaf (green), Petal Sugar (rose), Sunny Citron (gold) ===== */
@@ -1638,7 +1638,7 @@ nav.pills a.ed-reserve { position: relative; }
 
 /* Good to know: the craft-paper artwork behind the cards and the FAQ, fading into the page paper at its top and bottom */
 .ed-ffwrap { position: relative; isolation: isolate; padding: 4.2rem 0 3.4rem; margin: 0; }
-.ed-ffwrap::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; bottom: -1px; z-index: -1; pointer-events: none; background: url(assets/good-to-know-bg.webp) center / 100% 100% no-repeat; filter: saturate(.62) brightness(1.03); -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 9%, #000 91%, transparent 100%); mask-image: linear-gradient(180deg, transparent 0, #000 9%, #000 91%, transparent 100%); }
+.ed-ffwrap::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; bottom: -1px; z-index: -1; pointer-events: none; background: url(assets/good-to-know-f7.webp) center / 100% 100% no-repeat; filter: saturate(.62) brightness(1.03); -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 9%, #000 91%, transparent 100%); mask-image: linear-gradient(180deg, transparent 0, #000 9%, #000 91%, transparent 100%); }
 @media (max-width: 900px) { .ed-ffwrap::before { background-size: cover; background-position: 8% 50%; } }
 
 
@@ -1716,7 +1716,7 @@ section.cg { padding-bottom: 1.6rem !important; }
 
 
 /* hero: the owner's thin frayed strip lies along the cut; the hero is clipped along the same line (profile in tear3.js) */
-.ed-tear-hero { height: calc(100vw * .059); margin-top: -26px; margin-bottom: -26px; background: url(assets/hero-edge.webp) center / 100% 100% no-repeat; }
+.ed-tear-hero { height: calc(100vw * .059); margin-top: -26px; margin-bottom: -26px; background: url(assets/hero-edge-f7.webp) center / 100% 100% no-repeat; }
 .ed-tear-hero::before, .ed-tear-hero::after { display: none; }
 /* trial: a peeking cat behind the torn edge of the hero (it is cut by the hero's own torn clip) */
 .ed-cat { position: absolute; z-index: 4; left: 4%; bottom: -3px; width: clamp(130px, 17vw, 250px); height: auto; pointer-events: none; }
@@ -1895,6 +1895,126 @@ section.ed-order:not(.bgr) .enq-card { background-image: none; }
 
 /* softer hero background so the soaps stand out (the soap photo itself is not touched) */
 .ed-hero-scene { filter: saturate(.52) brightness(1.03); opacity: .74; }
+
+/* ===== 2026-12-25: Newsreader + Absans, no hero backdrop, plain order section, new soap pop-up ===== */
+@font-face { font-family: "Absans"; src: url(assets/fonts/absans-regular.woff2) format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+:root { --serif: "Newsreader", Georgia, serif; --body: "Absans", system-ui, sans-serif; --dm: "Absans", system-ui, sans-serif; --script: "Absans", system-ui, sans-serif; --title: 26px; --subtitle: 24px; }
+html body, html body * { font-synthesis: none; }
+.cg-ribbon b, .cg-ribbon i, .cookie-note, .cookie-note span { font-family: var(--body); }
+html body h1, html body h2 { font-family: var(--serif); font-weight: 400; font-size: var(--title); line-height: 1.2; }
+html body h3, html body h4, html body .faq-list summary, html body details.faq-all > summary.faq-sum, html body .flip .ft, html body .enq-card .enq-title, html body .tell-lead { font-family: var(--serif); font-weight: 400; font-size: var(--subtitle); line-height: 1.2; }
+html body .enq-card .enq-sub, html body .faq-list .ans, html body .flip .bt { font-family: var(--body); font-size: 1rem; line-height: 1.5; }
+
+section.ed-order, section.ed-order.bgr { background-image: none; }
+html body .ed-order h2 { color: #1f1d1b; }
+
+dialog.batch-dialog { max-width: min(94vw, 960px); width: 100%; max-height: 92vh; overflow: visible; }
+.pd { position: relative; display: grid; grid-template-columns: 1fr 1fr; max-height: 92vh; overflow: auto; background: #FAFAF8; color: #232220; font-family: var(--body); }
+.pd-close { position: absolute; top: 14px; right: 16px; width: 44px; height: 44px; border: 0; background: none; font: 400 2rem/1 var(--body); color: #232220; cursor: pointer; z-index: 2; }
+.pd-media { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.4rem; padding: 2rem 1.6rem; background: #FAFAF8; }
+.pd-main { display: block; width: 100%; height: 360px; object-fit: contain; }
+.pd-thumbs { display: flex; gap: .7rem; }
+.pd-thumbs[hidden], .pd-qty[hidden], .pd-view[hidden] { display: none; }
+.pd-thumbs button { width: 52px; height: 52px; padding: 3px; border: 1px solid transparent; background: #FAFAF8; cursor: pointer; }
+.pd-thumbs button[aria-current="true"] { border-color: #232220; }
+.pd-thumbs img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.pd-note { margin: 0; text-align: center; font-size: .8rem; line-height: 1.7; color: #6b6964; }
+.pd-info { padding: 3.6rem 2.6rem 2rem; min-width: 0; }
+.pd-status { margin: 0 0 .7rem; font-size: .9rem; color: #6b6964; }
+html body .pd-info h3 { margin: 0; font-size: var(--title); color: #232220; text-align: left; }
+.pd-desc { margin: .9rem 0 1.5rem; font-size: 1rem; line-height: 1.7; }
+.pd-rows { margin: 0 0 .8rem; }
+.pd-rows > div { display: grid; grid-template-columns: 6rem 1fr; gap: .8rem; padding: .4rem 0; font-size: .95rem; line-height: 1.5; }
+.pd-rows dt { color: #6b6964; }
+.pd-rows dd { margin: 0; }
+.pd-acc { border-bottom: 1px solid #d9d8d2; }
+.pd-acc summary { display: flex; justify-content: space-between; align-items: center; min-height: 52px; font-size: 1rem; cursor: pointer; list-style: none; }
+.pd-acc summary::-webkit-details-marker { display: none; }
+.pd-acc summary::after { content: "+"; font-size: 1.3rem; }
+.pd-acc[open] summary::after { content: "\2212"; }
+.pd-acc p { margin: 0 0 1.1rem; font-size: .9rem; line-height: 1.7; color: #6b6964; }
+.pd-qty { display: flex; justify-content: space-between; align-items: center; margin-top: 1.3rem; font-size: 1rem; }
+.pd-step { display: flex; align-items: center; border: 1px solid #cfcec8; }
+.pd-step button { width: 44px; height: 44px; border: 0; background: none; font: 400 1.2rem/1 var(--body); color: #232220; cursor: pointer; }
+.pd-step button:disabled { color: #b9b8b2; cursor: default; }
+.pd-step output { min-width: 2rem; text-align: center; }
+.pd-add { display: block; width: 100%; margin-top: 1.3rem; min-height: 52px; border: 0; background: #232220; color: #fff; font: 400 1rem var(--body); cursor: pointer; }
+.pd-fine { margin: .9rem 0 0; font-size: .82rem; line-height: 1.6; color: #6b6964; }
+.pd-view { margin-top: .6rem; padding: .4rem 0; border: 0; background: none; font: 400 .9rem var(--body); color: #232220; text-decoration: underline; cursor: pointer; }
+@media (max-width: 700px) {
+  dialog.batch-dialog { max-width: calc(100vw - 14px); width: calc(100vw - 14px); max-height: 94vh; }
+  .pd { grid-template-columns: 1fr; max-height: 94vh; }
+  .pd-media { padding: 3.6rem 1.1rem 1.4rem; gap: 1rem; }
+  .pd-main { height: 260px; }
+  .pd-info { padding: 1.5rem 1.2rem 1.6rem; }
+}
+html body h1, html body h2 { font-size: var(--title) !important; }
+html body h3, html body h4, html body summary, html body .flip .ft, html body .enq-card .enq-title { font-family: var(--serif); font-weight: 400; font-size: var(--subtitle) !important; }
+html body .pd-info h3 { font-size: var(--title) !important; }
+html body .pd-acc summary { font-family: var(--body); font-size: 1rem !important; }
+html body .loop, html body .enq-card .enq-open, html body .enq-card .enq-open i { font-family: var(--body); font-weight: 400; }
+html body .enq-card .enq-open i { font-family: var(--serif); }
+/* softer text: warm charcoal instead of near-black */
+:root { --ink: #55504A; --ink-d: #55504A; --ink-2: #625D56; }
+html body .ed-order h2, html body .ed-whycard h3, html body .cg-ribbon b, html body .cg-ribbon i, .pd, .pd-close, html body .pd-info h3, .pd-step button, .pd-view { color: #55504A; }
+.pd-add { background: #55504A; }
+.pd-thumbs button[aria-current="true"] { border-color: #55504A; }
+/* ===== one type scale: headline 30-40, section 26, names 20, questions 18, text 15-16, labels 11 ===== */
+:root { --title: 26px; --subtitle: 20px; }
+html body .ed-hero h1 { font-size: clamp(30px, 2.8vw, 40px) !important; line-height: 1.15; }
+html body .faq-list summary { font-size: 18px !important; line-height: 1.35; padding: .85rem 0; }
+html body .faq-list .ans { font-size: 15px; line-height: 1.65; }
+html body .flip .ft { font-size: 20px !important; }
+html body .enq-card .enq-title { font-size: 22px !important; }
+html body .enq-card .enq-sub { font-size: 15px; }
+html body .loop { font-size: 15px; }
+@media (min-width: 1000px) {
+  html body .ed-ffwrap { aspect-ratio: auto; height: clamp(440px, 31vw, 480px); }
+  html body .ed-ffwrap .ed-row-label { left: calc(50% - var(--rail) / 2); top: 44px; }
+  html body .ed-ffwrap .ff-row > section.facts { left: calc(50% - var(--rail) / 2); top: 72px; width: calc(var(--rail) * .3); height: auto; }
+  html body .ed-ffwrap .ff-row > section.faq { left: calc(50% - var(--rail) / 2 + var(--rail) * .42); top: 72px; width: calc(var(--rail) * .58); }
+  html body .ed-ffwrap .facts .facts-intro { margin-bottom: 14px; }
+  html body .ed-ffwrap .faq-h { margin-bottom: 14px; }
+}
+@media (max-width: 999px) {
+  :root { --title: 24px; --subtitle: 18px; }
+  html body .ed-hero h1 { font-size: 30px !important; }
+  html body .faq-list summary { font-size: 17px !important; }
+  html body details.faq-all > summary.faq-sum { font-size: 20px !important; }
+}
+@media (min-width: 1000px) and (max-width: 1350px) { html body .ed-ffwrap .ff-row > section.faq { width: calc(var(--rail) * .5); } html body .ed-ffwrap .facts .stack-ctl { margin-top: 28px; } }
+@media (min-width: 600px) and (max-width: 999px) { html body .ed-ffwrap .facts .wrap { max-width: 420px; margin-left: calc(50% - var(--rail) / 2); } }
+/* torn paper band: crisp edges and texture, only a hairline fade where it meets the page */
+html body .ed-ffwrap::before { background-image: url(assets/good-to-know-crisp.webp?v=2); filter: none; -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 5%, #000 95%, transparent 100%); mask-image: linear-gradient(180deg, transparent 0, #000 5%, #000 95%, transparent 100%); }
+/* linen background; no torn band behind Fun facts and FAQ */
+html body .ed-ffwrap::before { display: none; }
+/* plaster background (upright version on tall screens) */
+@media (orientation: portrait) { body, .bubble { background-image: url(assets/plaster-tall.webp?v=2); } }
+/* enquiry card: nothing may trim it when it lifts and tilts */
+section.ed-order { overflow: visible; }
+@media (min-width: 1000px) { .ed-order-in { min-height: 17rem; } }
+/* hero: torn edge and cat sit a little higher */
+@media (min-width: 901px) { .ed-hero .wrap { padding-bottom: 2.25rem; } }
+/* phones and tablets: enlarged photos ran into the card next to them */
+@media (max-width: 1000px) { html body .cg-card[data-key] .cg-pic img { transform: none; } html body .cg-pic { padding-inline: .45rem; } }
+@media (max-width: 1000px) { html body .cg-card .cg-add { margin-top: auto; } }
+/* sold-out tag: tighter lettering, smaller thank-you line */
+html body .cg-ribbon { gap: .2rem; }
+html body .cg-ribbon b { font-size: .95rem; letter-spacing: .02em; line-height: 1.1; }
+html body .cg-ribbon i { font-size: .6rem; letter-spacing: .01em; line-height: 1.35; }
+@media (min-width: 1000px) { html body .cg-ribbon b { font-size: 1.1rem; } html body .cg-ribbon i { font-size: .68rem; } }
+@media (max-width: 999px) { html body .cg-ribbon b { font-size: .85rem; } html body .cg-ribbon i { font-size: .56rem; } }
+/* sold-out tag: lettering sized from the tag itself (cqw), so it can never spill over the edge */
+html body .cg-ribbon { container-type: inline-size; padding: 0 13% 0 11%; gap: 0; align-content: center; justify-items: center; }
+html body .cg-ribbon b { font-family: var(--serif); font-weight: 400; font-size: 12.5cqw; line-height: 1; letter-spacing: .12em; margin-right: -.12em; text-transform: uppercase; white-space: nowrap; }
+html body .cg-ribbon b::after { content: ""; display: block; width: 2.2em; height: 1px; margin: .4em auto .4em; background: currentColor; opacity: .35; transform: translateX(-.07em); }
+html body .cg-ribbon i { font-family: var(--body); font-style: normal; font-size: 10.5cqw; line-height: 1.3; letter-spacing: .01em; text-transform: none; opacity: 1; }
+/* readable on small screens: a minimum lettering size, and a wider tag on phones and tablets */
+html body .cg-ribbon b { font-size: max(14px, 12.5cqw); }
+html body .cg-ribbon i { font-size: max(12px, 10.5cqw); line-height: 1.25; }
+@media (max-width: 1000px) { html body .cg-ribbon { width: 96%; max-width: 230px; right: -2%; bottom: 0; padding: 0 9% 0 7%; } html body .cg-ribbon b::after { margin: .3em auto; } }
+/* keep more of the soap visible behind the tag */
+@media (max-width: 1000px) { html body .cg-ribbon { width: 82%; right: -3%; bottom: 1%; padding: 0 8% 0 6%; } html body .cg-ribbon b { font-size: 13px; } html body .cg-ribbon i { font-size: 11px; line-height: 1.2; } html body .cg-ribbon b::after { margin: .22em auto; } }
 </style>
 </head>
 <body>
@@ -1968,7 +2088,7 @@ section.ed-order:not(.bgr) .enq-card { background-image: none; }
 
   <!-- ============================ HERO ============================== -->
   <section class="hero ed-hero" id="soaps">
-    <div class="ed-hero-scene" aria-hidden="true"></div>
+    
     <img class="ed-cat" src="assets/cat-peek.webp" alt="" aria-hidden="true" width="760" height="276">
     <div class="wrap">
       <div class="ed-hero-copy">
@@ -2128,34 +2248,35 @@ section.ed-order:not(.bgr) .enq-card { background-image: none; }
 
 <!-- batch details (opened from the phone cards) -->
 <dialog class="batch-dialog" id="batchDialog" aria-labelledby="dlgTitle">
-  <div class="dlg paper">
-    <img class="clip" src="assets/paperclip.webp" alt="" aria-hidden="true">
-    <button class="close" type="button" data-close aria-label="Close">&times;</button>
-    <div class="dlg-car" id="dlgCar">
-      <div class="dlg-track" id="dlgTrack"></div>
-      <button type="button" class="car-btn prev" aria-label="Previous photo">&#8249;</button>
-      <button type="button" class="car-btn next" aria-label="Next photo">&#8250;</button>
-      <div class="car-dots" id="dlgDots"></div>
+  <div class="pd">
+    <button class="pd-close" type="button" data-close aria-label="Close">&times;</button>
+    <div class="pd-media">
+      <img class="pd-main" id="dlgMain" src="data:," alt="">
+      <div class="pd-thumbs" id="dlgThumbs"></div>
+      <p class="pd-note">Photographed in natural light.<br>Shapes and colours vary a little from bar to bar.</p>
     </div>
-    <h3 id="dlgTitle"></h3>
-    <p class="desc" id="dlgDesc"></p>
-    <dl class="rows">
-      <div><dt>Stock</dt><dd id="dlgStock"></dd></div>
-      <div><dt>Price</dt><dd id="dlgPrice"></dd></div>
-      <div><dt>Recommended for</dt><dd id="dlgGood"></dd></div>
-      <div><dt>Scent</dt><dd id="dlgFrag"></dd></div>
-    </dl>
-    <div class="free">
-      <p class="free-h">Free from</p>
-      <ul>
-        <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="19" r="6"/><circle cx="21" cy="11" r="4"/><circle cx="23" cy="22" r="3"/><path class="x" d="M5 27 L27 5"/></svg><span>Foaming agents</span></li>
-        <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="12" width="14" height="14" rx="3"/><path d="M11 12v-3h10v3"/><path d="M12.5 19h7"/><path class="x" d="M5 27 L27 5"/></svg><span>Preservatives</span></li>
-        <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="6" width="14" height="20" rx="3"/><path d="M9 12h14M9 20h14"/><path class="x" d="M5 27 L27 5"/></svg><span>Petroleum-derived ingredients</span></li>
-        <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="9" cy="16" r="3.5"/><path d="M12.5 16 C 16 11, 18 21, 22 16 S 27 14, 29 16"/><path class="x" d="M5 27 L27 5"/></svg><span>Synthetic surfactants</span></li>
-      </ul>
+    <div class="pd-info">
+      <p class="pd-status" id="dlgStock"></p>
+      <h3 id="dlgTitle"></h3>
+      <p class="pd-desc" id="dlgDesc"></p>
+      <dl class="pd-rows">
+        <div><dt>Price</dt><dd id="dlgPrice"></dd></div>
+        <div><dt>Scent</dt><dd id="dlgFrag"></dd></div>
+        <div><dt>Batch</dt><dd id="dlgBatch"></dd></div>
+      </dl>
+      <details class="pd-acc"><summary>What&rsquo;s in this bar?</summary><p id="dlgIngs"></p></details>
+      <details class="pd-acc"><summary>How to use &amp; care</summary><p>Lather with water, rinse well and let the bar dry between washes. Avoid contact with eyes. Stop using if irritation occurs.</p></details>
+      <div class="pd-qty" id="dlgQtyRow"><span>Quantity</span>
+        <div class="pd-step">
+          <button type="button" id="dlgMinus" aria-label="Decrease quantity">&minus;</button>
+          <output id="dlgQty">1</output>
+          <button type="button" id="dlgPlus" aria-label="Increase quantity">+</button>
+        </div>
+      </div>
+      <button class="pd-add" type="button" id="dlgAdd">Add to my enquiry</button>
+      <p class="pd-fine">An enquiry, with no commitment. We&rsquo;ll confirm everything together.</p>
+      <button class="pd-view" type="button" id="dlgView" hidden>View my enquiry</button>
     </div>
-    <details class="inci"><summary>Ingredient list</summary><p id="dlgIngs"></p></details>
-    <div class="dlg-foot"><button class="loop loop-sec" type="button" id="dlgAdd">I&rsquo;d like this <span class="go" aria-hidden="true"></span></button></div>
   </div>
 </dialog>
 
@@ -2505,13 +2626,19 @@ section.ed-order:not(.bgr) .enq-card { background-image: none; }
     $('dlgDesc').textContent = b.desc;
     $('dlgPrice').textContent = 'RM ' + b.price;
     $('dlgIngs').textContent = plainIngredients(b);
-    $('dlgFrag').textContent = b.frag;
-    $('dlgGood').textContent = b.good;
-    var st = STOCK[key] || 0, img = $('dlgImg');
-    $('dlgStock').textContent = COMING[key] ? st + ' pcs · order now, ' + COMING[key].replace('Ready', 'ready') : st === 0 ? 'Sold out' : st === 1 ? '1 pc (last bar)' : st + ' pcs';
+    $('dlgFrag').textContent = b.frag.replace(/\s*\((.*?) oil\)/, ' · $1').replace(', ', ' · ');
+        var st = STOCK[key] || 0;
+    $('dlgStock').textContent = st ? 'Available' : 'Sold out';
+    $('dlgBatch').textContent = st === 0 ? 'Sold out' : st + (st === 1 ? ' bar' : ' bars') + ' shown in the current catalogue';
+    var row = rowFor(b.title);
+    dlgQty = (row && parseInt(row.querySelector('.step-input').value, 10)) || 1;
+    showQty();
+    $('dlgQtyRow').hidden = st === 0;
+    dlg.querySelectorAll('details').forEach(function (d) { d.open = false; });
     buildCarousel(key);
     refreshAdd();
     dlg.showModal();
+    dlg.querySelector('.pd').scrollTop = 0;
   }
 
   /* show each soap's price on the list itself (desktop tags and phone cards), not only inside the pop-up */
@@ -2537,7 +2664,7 @@ section.ed-order:not(.bgr) .enq-card { background-image: none; }
   var NEXT_BATCH = 'about 20 Dec';
   /* soaps still curing: shown in the "Coming soon" box, not in the main grid. They can already be added to an enquiry. */
   /* soaps that can be ordered now but are still curing: shown with a "ready to use" date */
-  var COMING = { 'rustic-sakura': 'Ready to use from 20 Dec', 'merry-berry': 'Ready to use from 20 Dec' };
+  var COMING = {};
   /* short skin-type line on each card (the pop-up keeps the longer note) */
   var SKIN = { coconut: 'Hands and kitchen', 'apple-carrot': 'Normal skin', tomato: 'Dry, sensitive skin', himalayan: 'Oily skin', 'honey-turmeric': 'Dry, sensitive skin', stout: 'Normal to dry skin', goatmilk: 'Dry, sensitive skin', vinegar: 'Oily skin', 'rustic-sakura': 'Normal to dry skin', 'merry-berry': 'Normal skin' };
   var STOCK = { 'rustic-sakura': 9, 'merry-berry': 9, 'honey-turmeric': 5, goatmilk: 4, coconut: 3, tomato: 3, stout: 3, vinegar: 0, himalayan: 0, 'apple-carrot': 0 };
@@ -2583,8 +2710,7 @@ section.ed-order:not(.bgr) .enq-card { background-image: none; }
     '<path class="f" d="M4 12 C 50 6, 140 14, 196 8 L 187 36 L 197 62 C 140 68, 60 58, 3 64 L 12 38 Z"/>' +
     '<path class="s" d="M5 11 C 52 5, 138 13, 195 9 L 186 35 L 196 61 C 138 66, 62 59, 4 63 L 13 38 Z"/>' +
     '<path class="s s2" d="M9 15 C 56 10, 140 17, 192 12 M10 60 C 60 55, 140 63, 190 58"/>' +
-    '</svg><b>Sold out</b><i>thank you for your support! ' +
-    '<svg class="hrt" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 C 5 15.5, 1.5 11, 4.5 6.5 C 7 3.5, 10.5 5, 12 8 C 13.5 4.8, 17.5 3.5, 19.8 6.6 C 22.5 11, 18.5 15.5, 12 21 Z"/></svg></i></span>';
+    '</svg><b>Sold out</b><i>Thank you for<br>your support</i></span>';
   function decorate(root) {
     (root || document).querySelectorAll('.loop').forEach(function (el) {
       if (!el.querySelector(':scope > svg.ln')) el.insertAdjacentHTML('beforeend', LOOP_SVG);
@@ -2640,29 +2766,46 @@ section.ed-order:not(.bgr) .enq-card { background-image: none; }
       (EXTRA_PHOTOS[key] || []).forEach(function (p) { slides.push({ s: p }); });
       slides.push({ s: b.img, c: 1 });
     }
-    var track = $('dlgTrack'), dots = $('dlgDots'), car = $('dlgCar');
-    track.innerHTML = slides.map(function (it) { return '<img src="' + it.s + '" alt="' + esc(b.title) + ' photo"' + (it.c ? ' class="contain"' : it.f ? ' class="fit"' : '') + '>'; }).join('');
-    dots.innerHTML = slides.map(function (_, i) { return '<i class="' + (i === 0 ? 'on' : '') + '"></i>'; }).join('');
-    car.classList.toggle('single', slides.length < 2);
-    track.scrollLeft = 0;
+    slideList = slides; slideTitle = b.title;
+    $('dlgThumbs').innerHTML = slides.map(function (it, i) { return '<button type="button" data-i="' + i + '" aria-label="Photo ' + (i + 1) + '"><img src="' + it.s + '" alt=""></button>'; }).join('');
+    $('dlgThumbs').hidden = slides.length < 2;
+    showSlide(0);
   }
-  /* small photo note under the picture */
-  $('dlgCar').insertAdjacentHTML('afterend', '<p class="dlg-note">Photos are taken in natural light. Each bar is handmade, shape and colour may vary a little.</p>');
+  var slideList = [], slideTitle = '', slideAt = 0, dlgQty = 1;
+  function showSlide(i) {
+    slideAt = (i + slideList.length) % slideList.length;
+    $('dlgMain').src = slideList[slideAt].s; $('dlgMain').alt = slideTitle + ' photo';
+    $('dlgThumbs').querySelectorAll('button').forEach(function (t, n) { t.setAttribute('aria-current', String(n === slideAt)); });
+  }
+  $('dlgThumbs').addEventListener('click', function (e) { var t = e.target.closest('button'); if (t) showSlide(+t.getAttribute('data-i')); });
   (function () {
-    var track = $('dlgTrack'), dots = $('dlgDots');
-    track.addEventListener('scroll', function () {
-      var i = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
-      dots.querySelectorAll('i').forEach(function (d, n) { d.classList.toggle('on', n === i); });
-    });
-    $('dlgCar').querySelector('.prev').addEventListener('click', function () { track.scrollBy({ left: -track.clientWidth, behavior: 'smooth' }); });
-    $('dlgCar').querySelector('.next').addEventListener('click', function () { track.scrollBy({ left: track.clientWidth, behavior: 'smooth' }); });
+    var sx = 0, m = $('dlgMain');
+    m.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });
+    m.addEventListener('touchend', function (e) { var dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 40) showSlide(slideAt + (dx < 0 ? 1 : -1)); });
   })();
+
+  /* ---- quantity: kept in step with the enquiry form's own list ---- */
+  function rowFor(name) { return document.querySelector('#enqQtyList .qty-row[data-name="' + name.replace(/"/g, '\\"') + '"]'); }
+  function setRowQty(name, n) {
+    var row = rowFor(name); if (!row) return;
+    var input = row.querySelector('.step-input');
+    for (var i = 0; i < 99 && +input.value !== n; i++) row.querySelector(+input.value < n ? '.plus' : '.minus').click();
+  }
+  function showQty() {
+    var max = STOCK[currentKey] || 1;
+    dlgQty = Math.min(Math.max(dlgQty, 1), max);
+    $('dlgQty').textContent = dlgQty;
+    $('dlgMinus').disabled = dlgQty <= 1; $('dlgPlus').disabled = dlgQty >= max;
+  }
+  function stepQty(d) { dlgQty += d; showQty(); if (note.indexOf(current) > -1) setRowQty(current, dlgQty); }
+  $('dlgMinus').addEventListener('click', function () { stepQty(-1); });
+  $('dlgPlus').addEventListener('click', function () { stepQty(1); });
+  $('dlgView').addEventListener('click', function () { dlg.close(); document.getElementById('tellUs').click(); });
 
   /* ---- request / undo (a second tap removes it) ---- */
   function removeFromNote(item) {
     var i = note.indexOf(item); if (i > -1) note.splice(i, 1); syncNote();
-    var row = document.querySelector('#enqQtyList .qty-row[data-name="' + item.replace(/"/g, '\\"') + '"]');
-    if (row && row.querySelector('.step-input').value === '1') row.querySelector('.minus').click();
+    setRowQty(item, 0);
   }
   function toggleNote(item) { if (note.indexOf(item) > -1) removeFromNote(item); else addToNote(item); refreshAdd(); }
   var sendEl = document.getElementById('cgSend'), catVisible = false;
@@ -2679,7 +2822,8 @@ section.ed-order:not(.bgr) .enq-card { background-image: none; }
     if (currentKey) {
       var d = $('dlgAdd'), on2 = note.indexOf(BATCHES[currentKey].title) > -1;
       d.classList.toggle('is-on', on2);
-      d.firstChild.textContent = (on2 ? 'Added, undo' : (STOCK[currentKey] === 0 && !COMING[currentKey] ? 'Tell me when it’s back' : 'I\u2019d like this')) + ' ';
+      d.textContent = on2 ? 'Added \u2713  \u00B7  Remove' : (STOCK[currentKey] === 0 ? 'Tell me when it\u2019s back' : 'Add to my enquiry');
+      $('dlgView').hidden = !on2;
     }
     updateSend();
   }
@@ -2858,7 +3002,10 @@ section.ed-order:not(.bgr) .enq-card { background-image: none; }
   dlg.querySelector('[data-close]').addEventListener('click', function () { dlg.close(); });
   dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });   // click on backdrop
   $('dlgAdd').addEventListener('click', function () {
-    if (current) toggleNote(current);
+    if (!current) return;
+    var adding = note.indexOf(current) === -1;
+    toggleNote(current);
+    if (adding) setRowQty(current, dlgQty);
   });
 
   /* ------------------------------------------------------------------
